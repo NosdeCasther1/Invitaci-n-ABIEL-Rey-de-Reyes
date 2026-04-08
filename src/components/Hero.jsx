@@ -7,7 +7,7 @@ export default function Hero() {
       {/* Logos y Badge */}
       <div className="flex flex-row items-center justify-center gap-8 md:gap-16 mb-10 glass-pill px-8 py-6 md:px-12 md:py-8 rounded-full transition-all group hover:bg-white/10 border border-white/5 shadow-[0_0_30px_rgba(0,0,0,0.5)]">
         <img 
-          src="/Logo AD Rey de Reyes Llama_ Fondo Transparente.png" 
+          src="/Logo AD Rey de Reyes Llama_ Fondo Transparente.webp" 
           alt="Logo AD Rey de Reyes" 
           className="w-24 h-24 md:w-32 md:h-32 object-contain drop-shadow-[0_0_15px_rgba(250,204,21,0.3)] hover:scale-105 transition-transform duration-300 cursor-pointer"
           onError={(e) => { e.target.style.display = 'none' }}
