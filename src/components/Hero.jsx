@@ -31,7 +31,7 @@ export default function Hero() {
         Gran Aniversario
       </h2>
       
-      <h1 className="text-7xl md:text-9xl font-black text-transparent bg-clip-text bg-gradient-to-br from-white via-slate-100 to-yellow-200 uppercase tracking-tighter drop-shadow-2xl leading-none py-4 font-montserrat italic">
+      <h1 className="text-7xl md:text-9xl font-black text-transparent bg-clip-text bg-gradient-to-br from-white via-slate-100 to-yellow-200 uppercase tracking-tighter drop-shadow-[0_0_30px_rgba(255,255,255,0.3)] leading-none py-4 font-montserrat italic hover:drop-shadow-[0_0_50px_rgba(250,204,21,0.5)] transition-all duration-700">
         ABIEL
       </h1>
       
